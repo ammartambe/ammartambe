@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi there 👋, I’m Ammar Tambe
 
-<!--
-**ammartambe/ammartambe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full-Stack Developer | BCA Student
 
-Here are some ideas to get you started:
+I’m passionate about building web applications and learning modern technologies. I’m currently developing my skills in frontend and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technical Skills
+
+* Languages: JavaScript, TypeScript
+* Frontend: HTML, CSS, React.js
+* Backend: Node.js, NestJS
+* Database: MySQL
+* Tools: Git, GitHub, VS Code
+
+🚀 Projects
+
+* College Management API — A REST API built using NestJS, TypeScript, and MySQL, with student CRUD operations.
+
+🌱 Currently Learning
+
+* Full-Stack Web Development
+* REST API Development
+* Database Management
+
+🤝 Connect With Me
+
+* LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/ammar-tambe-8a1b3b384)
+* GitHub: [My GitHub Profile](https://github.com/ammartambe)
+
+Thanks for visiting my profile! 😊
